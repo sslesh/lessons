@@ -83,6 +83,7 @@ public class Loan {
         if (daysBorrowed <= allowedDays) {
             return 0.0;
         }
+        return (daysBorrowed - allowedDays) * dailyFineRate;
     }
 
     public void extendByDays(int additionalDays) {
