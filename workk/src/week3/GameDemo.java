@@ -1,6 +1,6 @@
 package week3;
 
-public class GameDemi {
+public class GameDemo {
     public static void main(String[] args) {
         Warrior warrior = new Warrior("Knight");
         warrior.introduce();
